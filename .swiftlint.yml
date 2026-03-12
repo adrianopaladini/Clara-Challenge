@@ -1,0 +1,12 @@
+# A minimal .swiftlint.yml file with some basic customizations
+disabled_rules:
+  # List specific rules to disable by their identifier
+opt_in_rules:
+  # Enable additional rules not in the default set
+  - empty_count
+  - force_unwrapping
+included:
+  # Specify paths to include (optional, defaults to all Swift files)
+  - Sources
+excluded:
+  # Specify paths to ignore (takes precedence over included)
